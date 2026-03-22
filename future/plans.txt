@@ -1,0 +1,8 @@
+deploy home wide communication 
+deploy remote comtrol
+deploy fast visual access and movement alerts
+deploy home wide audio transfer 
+deploy home wide smart device control systems
+deploy backend terminals etc
+deploy enriched data transfer capability including local binary, app, video etc sharing 
+deploy synchronous things like home wide music etc or light access 
